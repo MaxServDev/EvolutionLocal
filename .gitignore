@@ -3,6 +3,7 @@ Baileys
 # compiled output
 /dist
 /node_modules
+/coverage
 
 /Docker/.env
 
@@ -37,7 +38,21 @@ lerna-debug.log*
 /test/
 /src/env.yml
 /store
+/.env
+/.env.*
 *.env
+!.env.example
+!env.example
+!.env.template
+/tmp
+/temp
+/.cache
+/.turbo
+/.pytest_cache
+*.pid
+*.sqlite
+*.sqlite3
+*.db
 
 /temp/*
 
